@@ -1,0 +1,1 @@
+# bible-wisdom-support-app-ads
